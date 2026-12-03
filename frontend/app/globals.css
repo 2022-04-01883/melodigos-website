@@ -23,6 +23,11 @@
   --color-background: var(--color-background);
   --color-text-secondary: var(--color-text-secondary);
   --color-border: var(--color-border);
+   --font-sans: var(--font-inter);
+  --font-heading: var(--font-poppins);
+}
+h1, h2, h3 {
+  font-family: var(--font-heading);
 }
 
 body {
