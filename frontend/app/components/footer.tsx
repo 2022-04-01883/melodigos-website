@@ -24,7 +24,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-heading text-2xl font-bold">Melodigos</p>
-          <p className="mt-3 text-white/70">Your home, taken care of.</p>
+          <p className="mt-3 text-white/70">Less Burden. More Life</p>
         </div>
 
         <div>
