@@ -46,7 +46,7 @@ export default function Footer() {
             <li>Email: info@your-email.com</li>
             <li>Phone: +255 000 000 000</li>
             <li>
-              <Link href="/contact" className="hover:text-accent">
+              <Link href="/request-service" className="hover:text-accent">
                 Request a service
               </Link>
             </li>
@@ -69,7 +69,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-sm text-white/70 sm:flex-row sm:justify-between">
-          <p>© {new Date().getFullYear()} Melodigos. All rights reserved.</p>
+          <p>&#169; 2026 Melodigos. All rights reserved.</p>
           <ul className="flex gap-6">
             {legalLinks.map((link) => (
               <li key={link.href}>

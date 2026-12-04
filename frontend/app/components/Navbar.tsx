@@ -36,7 +36,7 @@ export default function Navbar() {
         </ul>
 
         <Link
-          href="/contact"
+          href="/request-service"
           className="hidden rounded-lg bg-accent px-5 py-2 font-semibold text-primary md:block"
         >
           Request a service
@@ -69,7 +69,7 @@ export default function Navbar() {
             ))}
             <li>
               <Link
-                href="/contact"
+                href="/request-service"
                 onClick={() => setOpen(false)}
                 className="inline-block rounded-lg bg-accent px-5 py-2 font-semibold text-primary"
               >

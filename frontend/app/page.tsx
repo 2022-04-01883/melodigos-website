@@ -62,7 +62,7 @@ export default function Home() {
           </p>
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
             <Link
-              href="/contact"
+              href="/request-service"
               className="rounded-lg bg-accent px-8 py-3 font-semibold text-primary"
             >
               Request a service
@@ -130,7 +130,7 @@ export default function Home() {
           Tell us what you need, and we will take it from there.
         </p>
         <Link
-          href="/contact"
+          href="/request-service"
           className="mt-8 inline-block rounded-lg bg-accent px-8 py-3 font-semibold text-primary"
         >
           Request a service
