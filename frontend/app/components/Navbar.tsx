@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 const links = [
   { href: "/", label: "Home" },
@@ -17,9 +18,19 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <Link href="/" className="font-heading text-2xl font-bold text-primary">
-          Melodigos
-        </Link>
+        <Link href="/" className="flex items-center gap-2">
+  <Image
+    src="/images/logo-icon.png"
+    alt=""
+    width={65}
+    height={40}
+    priority
+    className="h-10 w-auto"
+  />
+  <span className="font-heading text-2xl font-bold text-primary">
+    Melodigos
+  </span>
+</Link>
 
         {/* Desktop menu */}
         <ul className="hidden items-center gap-8 md:flex">
