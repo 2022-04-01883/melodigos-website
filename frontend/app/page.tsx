@@ -1,11 +1,24 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-primary text-white">
-        <div className="mx-auto max-w-6xl px-4 py-24 text-center md:py-36">
+      <section className="relative overflow-hidden bg-primary text-white">
+        <div className="absolute inset-x-0 bottom-0 top-12">
+          <Image
+            src="/images/hero-service-team.png"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_35%] opacity-50"
+          />
+        </div>
+        <div className="absolute inset-0 bg-primary/65" />
+
+        <div className="relative mx-auto max-w-6xl px-4 py-24 text-center md:py-36">
           <h1 className="text-4xl font-bold md:text-6xl">
             Less burden. More life.
           </h1>
@@ -32,8 +45,10 @@ export default function Home() {
       </section>
 
       {/* Closing call to action */}
-      <section className="mx-auto max-w-6xl px-4 py-16 text-center">
-        <h2 className="text-3xl font-bold">We handle the tasks. You enjoy the moments.</h2>
+      <section className="mx-auto max-w-4xl px-4 py-12 text-center">
+        <h2 className="text-3xl font-bold">
+          We handle the tasks. You enjoy the moments.
+        </h2>
         <p className="mt-3 text-text-secondary">
           Tell us what you need, and we will take it from there.
         </p>
