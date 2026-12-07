@@ -43,8 +43,8 @@ export default function Footer() {
         <div>
           <h3 className="font-heading font-semibold">Contact</h3>
           <ul className="mt-3 space-y-2 text-white/70">
-            <li>Email: info@your-email.com</li>
-            <li>Phone: +255 000 000 000</li>
+            <li>Email: melodigostz@gmail.com</li>
+            <li>Phone: +255 659743238</li>
             <li>
               <Link href="/request-service" className="hover:text-accent">
                 Request a service
