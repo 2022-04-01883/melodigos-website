@@ -1,4 +1,10 @@
 import Link from "next/link";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaTiktok,
+  FaLinkedinIn,
+} from "react-icons/fa6";
 
 const companyLinks = [
   { href: "/about", label: "About" },
@@ -13,9 +19,30 @@ const legalLinks = [
 ];
 
 const socialLinks = [
-  { href: "#", label: "Facebook" },
-  { href: "#", label: "Instagram" },
-  { href: "#", label: "WhatsApp" },
+  {
+    label: "Instagram",
+    username: "melodigod_Tz",
+    href: "https://www.instagram.com/melodigod_Tz/",
+    Icon: FaInstagram,
+  },
+  {
+    label: "Facebook",
+    username: "melodigod_Tz",
+    href: "https://www.facebook.com/melodigod_Tz",
+    Icon: FaFacebookF,
+  },
+  {
+    label: "TikTok",
+    username: "melodigod_Tz",
+    href: "https://www.tiktok.com/@melodigod_Tz",
+    Icon: FaTiktok,
+  },
+  {
+    label: "LinkedIn",
+    username: "melodigos",
+    href: "https://www.linkedin.com/company/melodigos/",
+    Icon: FaLinkedinIn,
+  },
 ];
 
 export default function Footer() {
@@ -58,8 +85,15 @@ export default function Footer() {
           <ul className="mt-3 space-y-2 text-white/70">
             {socialLinks.map((link) => (
               <li key={link.label}>
-                <a href={link.href} className="hover:text-accent">
-                  {link.label}
+                <a
+                  href={link.href}
+                  aria-label={`${link.label}: ${link.username}`}
+                  className="inline-flex items-center gap-2 hover:text-accent"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <link.Icon aria-hidden="true" className="h-5 w-5" />
+                  <span>{link.username}</span>
                 </a>
               </li>
             ))}
