@@ -1,0 +1,168 @@
+{
+  "nav": {
+    "home": "Nyumbani",
+    "services": "Huduma",
+    "howItWorks": "Jinsi inavyofanya kazi",
+    "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+    "about": "Kuhusu sisi",
+    "requestService": "Omba huduma",
+    "toggleMenu": "Fungua au funga menyu",
+    "switchToSwahili": "Kiswahili",
+    "switchToEnglish": "English",
+    "changeToSwahili": "Badili lugha iwe Kiswahili",
+    "changeToEnglish": "Badili lugha iwe Kiingereza"
+  },
+  "common": {
+    "requestService": "Omba huduma",
+    "thankYou": "Asante!",
+    "comingSoon": "Ukurasa huu utapatikana hivi karibuni."
+  },
+  "home": {
+    "heading": "Punguza mzigo. Furahia maisha zaidi.",
+    "description": "Tunafanya maisha ya kila siku yawe rahisi, kazi moja baada ya nyingine. Melodigos inakuunganisha na watu wenye ujuzi na waaminifu kwa usafi, mapishi, bustani, kufua na huduma nyingine, ili upate muda wako.",
+    "seeServices": "Tazama huduma zetu",
+    "closingHeading": "Sisi tunashughulikia kazi. Wewe furahia nyakati zako.",
+    "closingDescription": "Tuambie unahitaji nini, nasi tutaendelea kuanzia hapo."
+  },
+  "services": {
+    "heading": "Huduma Zetu",
+    "intro": "Kazi za kila siku zinafanywa na watu waaminifu, waliosajiliwa na wenye ujuzi.",
+    "cleaning": {
+      "title": "Usafi wa nyumbani",
+      "description": "Usafi wa kila chumba ili urudi nyumbani penye hali safi na ya kupendeza.",
+      "sweeping": "Kufagia na kupangusa sakafu",
+      "dusting": "Kufuta vumbi na kusafisha sehemu mbalimbali",
+      "kitchen": "Usafi wa jikoni na bafu"
+    },
+    "meals": {
+      "title": "Mapishi ya nyumbani",
+      "description": "Chakula cha nyumbani kinachoandaliwa kwa ajili yako na familia yako.",
+      "daily": "Chakula cha kila siku au kila wiki",
+      "kitchen": "Huandaliwa jikoni kwako",
+      "cleanKitchen": "Jiko huachwa safi"
+    },
+    "gardening": {
+      "title": "Utunzaji wa bustani",
+      "description": "Tunatunza maua na bustani yako ya mboga, kuanzia kupanda hadi kupanga vizuri.",
+      "planting": "Kupanda na kumwagilia",
+      "weeding": "Kupalilia na kupogoa",
+      "beds": "Vitanda vya maua na mboga"
+    },
+    "laundry": {
+      "title": "Huduma ya kufua nyumbani",
+      "description": "Kufua, kukausha na kukunja nguo nyumbani kwako.",
+      "washing": "Kufua na kukausha",
+      "folding": "Kukunja na kupanga nguo",
+      "ironing": "Kupiga pasi unapoomba"
+    },
+    "events": {
+      "title": "Msaada wa hafla",
+      "description": "Kutoa vinywaji, kufanya usafi na kupanga ukumbi kabla na baada ya hafla.",
+      "serving": "Kuhudumia vinywaji na wageni",
+      "arrangement": "Kupanga ukumbi",
+      "cleaning": "Kusafisha baada ya hafla"
+    }
+  },
+  "howItWorks": {
+    "heading": "Jinsi Inavyofanya Kazi",
+    "intro": "Kupata msaada wa nyumbani kunapaswa kuwa rahisi. Hivi ndivyo inavyofanya kazi.",
+    "step1Title": "Tuambie unahitaji nini",
+    "step1Description": "Tuma ombi ukieleza huduma unayotaka, eneo na muda. Inachukua dakika moja tu.",
+    "step2Title": "Tunakutafutia msaidizi anayekufaa",
+    "step2Description": "Melodigos anakupangia mfanyakazi huru aliyesajiliwa na anayefaa kwa kazi yako.",
+    "step3Title": "Pumzika",
+    "step3Description": "Kazi inafanywa huku ukipumzika, ukifanya kazi au ukitumia muda na familia yako."
+  },
+  "about": {
+    "eyebrow": "Kuhusu MELODIGOS",
+    "heading": "Punguza mzigo. Furahia maisha zaidi.",
+    "intro": "Kufanya maisha ya kila siku yawe rahisi, kazi moja baada ya nyingine.",
+    "whoWeAre": "Sisi Ni Nani",
+    "who1": "MELODIGOS ni kampuni ya huduma za kusaidia kazi za kila siku. Tunafanya maisha yawe rahisi kwa kuwaunganisha watu na wasaidizi wenye ujuzi na waaminifu wanaoweza kutekeleza kazi zinazohitaji muda, juhudi na ujuzi wa vitendo.",
+    "who2": "Tumehamasishwa na ndege mdumadu, anayejulikana kwa kuwaongoza watu kupata wanachohitaji. MELODIGOS ilianzishwa kwa imani kwamba kila mtu anastahili kupata msaada unaofaa anapouhitaji.",
+    "who3": "Tunaelewa kuwa kusawazisha majukumu ya kazi, familia na shughuli za nyumbani kunaweza kuwa changamoto. Watu wengi wanataka nyumba safi, yenye starehe na ya kuvutia, huku wakipata muda wao na wa wapendwa wao. Hata hivyo, ratiba ngumu na majukumu ya kila siku hufanya jambo hili kuwa gumu.",
+    "who4": "Hapo ndipo tunapokusaidia.",
+    "whatWeDo": "Tunachofanya",
+    "what1": "Tunawaunganisha watu binafsi na familia na wasaidizi wanaotoa msaada wa vitendo katika majukumu ya kila siku ya nyumbani.",
+    "what2": "Huduma zetu zinajumuisha usafi wa nyumbani na usafi wa kina, kufua, kupiga pasi, kuosha vyombo, mapishi, bustani, kumwagilia mimea na kazi nyingine za nyumbani.",
+    "what3": "Mbali na kazi za nyumbani, MELODIGOS pia huwezesha upatikanaji wa msaada wa muda unaotegemea ujuzi kwa shughuli kama vile hafla na kazi nyingine ambazo watu binafsi, familia na biashara zinaweza kuhitaji kusaidiwa.",
+    "what4": "Iwe kazi inachukua saa chache, siku nzima au siku kadhaa, lengo letu ni kurahisisha upatikanaji wa msaada unaohitaji.",
+    "why": "Kwa Nini MELODIGOS?",
+    "why1": "Tunaamini watu hawapaswi kukosa mapumziko, muda wa familia au ustawi wao binafsi kwa sababu ya majukumu ya kila siku.",
+    "why2": "Pia tunatambua kuwa watu wengi wana ujuzi muhimu wa vitendo na wako tayari kufanya kazi, lakini wanahitaji fursa za kutumia ujuzi huo.",
+    "why3": "MELODIGOS inaunganisha mahitaji haya mawili.",
+    "why4": "Tunawaunganisha wanaohitaji msaada na wenye uwezo wa kuutoa. Hii hurahisisha kazi za kila siku na kutengeneza fursa kupitia ujuzi na huduma.",
+    "commitment": "Dhamira Yetu",
+    "commitment1": "Tumejizatiti kufanya upatikanaji wa msaada uwe rahisi na wa kuaminika.",
+    "commitment2": "Kupitia kila muunganisho na kila kazi tunayosaidia kukamilisha, tunalenga kupunguza mizigo ya kila siku, kutengeneza fursa na kuboresha maisha.",
+    "closing": "MELODIGOS: Sisi tunashughulikia kazi. Wewe furahia nyakati zako."
+  },
+  "faq": {
+    "heading": "Maswali Yanayoulizwa Mara kwa Mara",
+    "intro": "Yote unayoweza kutaka kujua kabla ya kuomba huduma.",
+    "servicesCategory": "Huduma",
+    "requestsCategory": "Maombi na gharama",
+    "assistantsCategory": "Wasaidizi wa kazi",
+    "serviceQ1": "Melodigos hutoa huduma zipi?",
+    "serviceA1": "Tunawaunganisha watu na wasaidizi wa kazi za nyumbani kama usafi, kufua, kupiga pasi, kuosha vyombo, mapishi na bustani. Pia tunatoa msaada wa hafla.",
+    "serviceQ2": "Je, ninaweza kuomba msaada kwa kazi ambayo haijaorodheshwa hapa?",
+    "serviceA2": "Unaweza kueleza kazi unayohitaji msaada nayo kwenye fomu ya ombi. Timu yetu itawasiliana nawe kujadili ombi lako.",
+    "requestQ1": "Ninaombaje huduma?",
+    "requestA1": "Tumia fomu ya Omba Huduma kutueleza unachohitaji. Timu yetu itawasiliana nawe kuthibitisha maelezo.",
+    "requestQ2": "Huduma inagharimu kiasi gani?",
+    "requestA2": "Gharama hutegemea kazi. Tuma ombi, nasi tutajadili maelezo nawe tutakapowasiliana.",
+    "assistantQ1": "Nani atatoa huduma?",
+    "assistantA1": "Melodigos huwaunganisha wateja na wasaidizi wenye ujuzi na waaminifu. Wasaidizi wetu wamehakikiwa na kusajiliwa.",
+    "assistantQ2": "Je, ninaweza kuomba msaada wa kazi ya mara moja?",
+    "assistantA2": "Ndiyo. Tunaweza kusaidia kazi zinazochukua saa chache, siku nzima au siku kadhaa. Eleza mahitaji yako kwenye fomu ili timu yetu ithibitishe maelezo.",
+    "noAnswerHeading": "Hujapata jibu lako?",
+    "noAnswerDescription": "Tuulize hapa, nasi tutakujibu.",
+    "askHere": "Uliza hapa"
+  },
+  "requestForm": {
+    "heading": "Omba Huduma",
+    "intro": "Tuambie unahitaji nini. Itachukua takriban dakika moja, nasi tutawasiliana nawe kuthibitisha.",
+    "fullName": "Jina kamili",
+    "phone": "Nambari ya simu",
+    "email": "Barua pepe",
+    "optional": "si lazima",
+    "serviceNeeded": "Huduma unayohitaji",
+    "chooseService": "Chagua huduma",
+    "location": "Mahali (eneo au anwani)",
+    "date": "Tarehe unayopendelea",
+    "notes": "Kuna jambo jingine tunalopaswa kujua?",
+    "submit": "Tuma ombi",
+    "received": "Tumepokea ombi lako. Mwakilishi wa Melodigos atawasiliana nawe hivi karibuni kuthibitisha maelezo.",
+    "another": "Tuma ombi jingine"
+  },
+  "askQuestion": {
+    "heading": "Uliza Swali",
+    "intro": "Andika swali lako hapa chini, nasi tutajibu haraka iwezekanavyo.",
+    "question": "Swali lako",
+    "submit": "Tuma swali",
+    "received": "Tumepokea swali lako. Asante kwa kuwasiliana nasi.",
+    "another": "Uliza swali jingine"
+  },
+  "pages": {
+    "blog": "Blogu",
+    "contact": "Omba Huduma",
+    "privacy": "Sera ya Faragha",
+    "terms": "Sheria na Masharti",
+    "comingSoon": "Ukurasa huu utapatikana hivi karibuni."
+  },
+  "footer": {
+    "tagline": "Punguza mzigo. Furahia maisha zaidi.",
+    "company": "Kampuni",
+    "contact": "Mawasiliano",
+    "email": "Barua pepe",
+    "phone": "Simu",
+    "followUs": "Tufuate",
+    "rights": "Haki zote zimehifadhiwa.",
+    "about": "Kuhusu sisi",
+    "howItWorks": "Jinsi inavyofanya kazi",
+    "blog": "Blogu",
+    "faq": "Maswali Yanayoulizwa Mara kwa Mara",
+    "privacy": "Sera ya Faragha",
+    "terms": "Sheria na Masharti"
+  }
+}
