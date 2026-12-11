@@ -1,20 +1,21 @@
 import Link from "next/link";
+import T from "../components/T";
 
 const steps = [
   {
     number: "1",
-    title: "Tell us what you need",
-    text: "Send a request with the service you want, the place and the time. It takes only a minute.",
+    title: "howItWorks.step1Title",
+    text: "howItWorks.step1Description",
   },
   {
     number: "2",
-    title: "We match you",
-    text: "Melodigos assigns a registered, independent freelancer who is right for your task.",
+    title: "howItWorks.step2Title",
+    text: "howItWorks.step2Description",
   },
   {
     number: "3",
-    title: "Relax",
-    text: "The work gets done while you rest, work or spend time with your family.",
+    title: "howItWorks.step3Title",
+    text: "howItWorks.step3Description",
   },
 ];
 
@@ -23,9 +24,9 @@ export default function HowItWorksPage() {
     <>
       <section className="bg-primary text-white">
         <div className="mx-auto max-w-6xl px-4 py-16 text-center">
-          <h1 className="text-4xl font-bold md:text-5xl">How It Works</h1>
+          <h1 className="text-4xl font-bold md:text-5xl"><T id="howItWorks.heading" /></h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-white/80">
-            Getting help at home should be simple. Here is how it works.
+            <T id="howItWorks.intro" />
           </p>
         </div>
       </section>
@@ -38,8 +39,8 @@ export default function HowItWorksPage() {
                 {step.number}
               </div>
               <div>
-                <h2 className="text-2xl font-semibold">{step.title}</h2>
-                <p className="mt-2 text-text-secondary">{step.text}</p>
+                <h2 className="text-2xl font-semibold"><T id={step.title} /></h2>
+                <p className="mt-2 text-text-secondary"><T id={step.text} /></p>
               </div>
             </div>
           ))}
@@ -50,7 +51,7 @@ export default function HowItWorksPage() {
             href="/request-service"
             className="inline-block rounded-lg bg-accent px-8 py-3 font-semibold text-primary"
           >
-            Request a service
+            <T id="common.requestService" />
           </Link>
         </div>
       </section>

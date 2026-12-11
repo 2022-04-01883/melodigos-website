@@ -1,0 +1,168 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "about": "About",
+    "requestService": "Request a service",
+    "toggleMenu": "Toggle menu",
+    "switchToSwahili": "Kiswahili",
+    "switchToEnglish": "English",
+    "changeToSwahili": "Change language to Swahili",
+    "changeToEnglish": "Change language to English"
+  },
+  "common": {
+    "requestService": "Request a service",
+    "thankYou": "Thank you!",
+    "comingSoon": "This page is coming soon."
+  },
+  "home": {
+    "heading": "Less burden. More life.",
+    "description": "Making everyday life easier, one task at a time. Melodigos connects you with skilled and reliable people for cleaning, meals, gardening, laundry and more, so you get your time back.",
+    "seeServices": "See our services",
+    "closingHeading": "We handle the tasks. You enjoy the moments.",
+    "closingDescription": "Tell us what you need, and we will take it from there."
+  },
+  "services": {
+    "heading": "Our Services",
+    "intro": "Everyday tasks, handled by trusted, registered people who do them well.",
+    "cleaning": {
+      "title": "Home cleaning",
+      "description": "General cleanliness for every room, so you come home to a fresh space.",
+      "sweeping": "Sweeping and mopping",
+      "dusting": "Dusting and surfaces",
+      "kitchen": "Kitchen and bathroom cleaning"
+    },
+    "meals": {
+      "title": "Meal preparation",
+      "description": "Home-cooked meals prepared for you and your family.",
+      "daily": "Daily or weekly meals",
+      "kitchen": "Prepared in your kitchen",
+      "cleanKitchen": "Kitchen left clean"
+    },
+    "gardening": {
+      "title": "Gardening",
+      "description": "Care for your flowers and vegetable garden, from planting to tidying.",
+      "planting": "Planting and watering",
+      "weeding": "Weeding and pruning",
+      "beds": "Flower and vegetable beds"
+    },
+    "laundry": {
+      "title": "Laundry at home",
+      "description": "Washing, drying and folding, handled in your own home.",
+      "washing": "Washing and drying",
+      "folding": "Folding and sorting",
+      "ironing": "Ironing on request"
+    },
+    "events": {
+      "title": "Events assistance",
+      "description": "Serving drinks, cleaning, and arranging event halls before and after.",
+      "serving": "Serving drinks and guests",
+      "arrangement": "Hall arrangement",
+      "cleaning": "Cleaning after the event"
+    }
+  },
+  "howItWorks": {
+    "heading": "How It Works",
+    "intro": "Getting help at home should be simple. Here is how it works.",
+    "step1Title": "Tell us what you need",
+    "step1Description": "Send a request with the service you want, the place and the time. It takes only a minute.",
+    "step2Title": "We match you",
+    "step2Description": "Melodigos assigns a registered, independent freelancer who is right for your task.",
+    "step3Title": "Relax",
+    "step3Description": "The work gets done while you rest, work or spend time with your family."
+  },
+  "about": {
+    "eyebrow": "About MELODIGOS",
+    "heading": "Less burden. More life.",
+    "intro": "Making everyday life easier, one task at a time.",
+    "whoWeAre": "Who We Are",
+    "who1": "MELODIGOS is a task assistance company dedicated to making everyday life easier by connecting people with skilled and reliable individuals who can help them accomplish tasks that require time, effort, and practical skills.",
+    "who2": "Inspired by the honeyguide bird, known for guiding people toward what they need, MELODIGOS was founded on the belief that everyone deserves access to the right assistance when they need it.",
+    "who3": "We understand that balancing professional responsibilities, family commitments, and household activities can be challenging. Many people want to maintain clean, comfortable, and beautiful homes while enjoying time for themselves and their loved ones, but demanding schedules and everyday responsibilities often make this difficult.",
+    "who4": "That is where we come in.",
+    "whatWeDo": "What We Do",
+    "what1": "We connect individuals and families with task assistants who provide practical support with everyday domestic responsibilities.",
+    "what2": "Our services include home cleaning, deep cleaning, laundry, ironing, dishwashing, meal preparation, gardening, watering plants, and other household tasks.",
+    "what3": "Beyond domestic assistance, MELODIGOS also provides a foundation for temporary, skill-based support for activities such as event assistance and other tasks that individuals, families, and businesses may need help completing.",
+    "what4": "Whether a task takes a few hours, a full day, or several days, our goal is to make accessing the assistance you need easier and more convenient.",
+    "why": "Why MELODIGOS?",
+    "why1": "We believe that people should not have to sacrifice their rest, family time, or personal well-being because of everyday responsibilities.",
+    "why2": "At the same time, we recognize that many people have valuable practical skills and the willingness to work but need opportunities to put those skills to use.",
+    "why3": "MELODIGOS brings these two needs together.",
+    "why4": "We create a connection between people who need assistance and people who are capable of providing it, making everyday tasks easier while creating opportunities through skills and service.",
+    "commitment": "Our Commitment",
+    "commitment1": "We are committed to making assistance more accessible, convenient, and dependable.",
+    "commitment2": "Through every connection we create and every task we help accomplish, we aim to reduce everyday burdens, create opportunities, and contribute to better living experiences.",
+    "closing": "MELODIGOS: We handle the tasks. You enjoy the moments."
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "intro": "Everything you may want to know before requesting a service.",
+    "servicesCategory": "Services",
+    "requestsCategory": "Requests and pricing",
+    "assistantsCategory": "Task assistants",
+    "serviceQ1": "What services does Melodigos offer?",
+    "serviceA1": "We connect people with help for household tasks such as cleaning, laundry, ironing, dishwashing, meal preparation and gardening. We also offer event assistance.",
+    "serviceQ2": "Can I request help with a task not listed here?",
+    "serviceA2": "You can describe the task you need help with in the request form. Our team will follow up to discuss your request.",
+    "requestQ1": "How do I request a service?",
+    "requestA1": "Use the Request a Service form to tell us what you need. Our team will contact you to confirm the details.",
+    "requestQ2": "How much does a service cost?",
+    "requestA2": "Pricing depends on the task. Submit a request and our team will discuss the details with you when they follow up.",
+    "assistantQ1": "Who will provide the service?",
+    "assistantA1": "Melodigos connects customers with skilled, reliable task assistants. Our services page describes them as trusted and registered helpers.",
+    "assistantQ2": "Can I request help for a one-time task?",
+    "assistantA2": "Yes. We can help with tasks that take a few hours, a full day or several days. Include your needs in the request form so our team can confirm the details.",
+    "noAnswerHeading": "Cannot find your answer?",
+    "noAnswerDescription": "Ask us here and our team will reply",
+    "askHere": "Ask here"
+  },
+  "requestForm": {
+    "heading": "Request a Service",
+    "intro": "Tell us what you need. It takes about a minute, and we will contact you to confirm.",
+    "fullName": "Full name",
+    "phone": "Phone number",
+    "email": "Email",
+    "optional": "optional",
+    "serviceNeeded": "Service needed",
+    "chooseService": "Choose a service",
+    "location": "Location (area or address)",
+    "date": "Preferred date",
+    "notes": "Anything else we should know?",
+    "submit": "Send request",
+    "received": "We have received your request. A Melodigos team member will contact you soon to confirm the details.",
+    "another": "Make another request"
+  },
+  "askQuestion": {
+    "heading": "Ask a Question",
+    "intro": "Write your question below and our team will reply as soon as possible.",
+    "question": "Your question",
+    "submit": "Send question",
+    "received": "We have received your question. Thank you for getting in touch.",
+    "another": "Ask another question"
+  },
+  "pages": {
+    "blog": "Blog",
+    "contact": "Request a Service",
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions",
+    "comingSoon": "This page is coming soon."
+  },
+  "footer": {
+    "tagline": "Less Burden. More Life",
+    "company": "Company",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "followUs": "Follow us",
+    "rights": "All rights reserved.",
+    "about": "About",
+    "howItWorks": "How it works",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  }
+}

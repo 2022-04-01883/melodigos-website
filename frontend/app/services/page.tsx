@@ -1,35 +1,36 @@
 import Link from "next/link";
+import T from "../components/T";
 
 const services = [
   {
     icon: "🧹",
-    title: "Home cleaning",
-    text: "General cleanliness for every room, so you come home to a fresh space.",
-    includes: ["Sweeping and mopping", "Dusting and surfaces", "Kitchen and bathroom cleaning"],
+    title: "services.cleaning.title",
+    text: "services.cleaning.description",
+    includes: ["services.cleaning.sweeping", "services.cleaning.dusting", "services.cleaning.kitchen"],
   },
   {
     icon: "🍲",
-    title: "Meal preparation",
-    text: "Home-cooked meals prepared for you and your family.",
-    includes: ["Daily or weekly meals", "Prepared in your kitchen", "Kitchen left clean"],
+    title: "services.meals.title",
+    text: "services.meals.description",
+    includes: ["services.meals.daily", "services.meals.kitchen", "services.meals.cleanKitchen"],
   },
   {
     icon: "🌱",
-    title: "Gardening",
-    text: "Care for your flowers and vegetable garden, from planting to tidying.",
-    includes: ["Planting and watering", "Weeding and pruning", "Flower and vegetable beds"],
+    title: "services.gardening.title",
+    text: "services.gardening.description",
+    includes: ["services.gardening.planting", "services.gardening.weeding", "services.gardening.beds"],
   },
   {
     icon: "🧺",
-    title: "Laundry at home",
-    text: "Washing, drying and folding, handled in your own home.",
-    includes: ["Washing and drying", "Folding and sorting", "Ironing on request"],
+    title: "services.laundry.title",
+    text: "services.laundry.description",
+    includes: ["services.laundry.washing", "services.laundry.folding", "services.laundry.ironing"],
   },
   {
     icon: "🥂",
-    title: "Events assistance",
-    text: "Serving drinks, cleaning, and arranging event halls before and after.",
-    includes: ["Serving drinks and guests", "Hall arrangement", "Cleaning after the event"],
+    title: "services.events.title",
+    text: "services.events.description",
+    includes: ["services.events.serving", "services.events.arrangement", "services.events.cleaning"],
   },
 ];
 
@@ -38,9 +39,9 @@ export default function ServicesPage() {
     <>
       <section className="bg-primary text-white">
         <div className="mx-auto max-w-6xl px-4 py-16 text-center">
-          <h1 className="text-4xl font-bold md:text-5xl">Our Services</h1>
+          <h1 className="text-4xl font-bold md:text-5xl"><T id="services.heading" /></h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-white/80">
-            Everyday tasks, handled by trusted, registered people who do them well.
+            <T id="services.intro" />
           </p>
         </div>
       </section>
@@ -53,13 +54,13 @@ export default function ServicesPage() {
               className="rounded-xl border border-border bg-white p-6"
             >
               <div className="text-4xl">{service.icon}</div>
-              <h2 className="mt-4 text-2xl font-semibold">{service.title}</h2>
-              <p className="mt-2 text-text-secondary">{service.text}</p>
+              <h2 className="mt-4 text-2xl font-semibold"><T id={service.title} /></h2>
+              <p className="mt-2 text-text-secondary"><T id={service.text} /></p>
               <ul className="mt-4 space-y-1">
                 {service.includes.map((item) => (
                   <li key={item} className="flex gap-2">
                     <span className="text-secondary">✓</span>
-                    {item}
+                    <T id={item} />
                   </li>
                 ))}
               </ul>
@@ -72,7 +73,7 @@ export default function ServicesPage() {
             href="/request-service"
             className="inline-block rounded-lg bg-accent px-8 py-3 font-semibold text-primary"
           >
-            Request a service
+            <T id="common.requestService" />
           </Link>
         </div>
       </section>

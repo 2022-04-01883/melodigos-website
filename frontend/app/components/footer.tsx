@@ -1,4 +1,5 @@
 import Link from "next/link";
+import T from "./T";
 import {
   FaFacebookF,
   FaInstagram,
@@ -7,15 +8,15 @@ import {
 } from "react-icons/fa6";
 
 const companyLinks = [
-  { href: "/about", label: "About" },
-  { href: "/how-it-works", label: "How it works" },
-  { href: "/blog", label: "Blog" },
-  { href: "/faq", label: "FAQ" },
+  { href: "/about", key: "about" },
+  { href: "/how-it-works", key: "howItWorks" },
+  { href: "/blog", key: "blog" },
+  { href: "/faq", key: "faq" },
 ];
 
 const legalLinks = [
-  { href: "/privacy-policy", label: "Privacy Policy" },
-  { href: "/terms-and-conditions", label: "Terms & Conditions" },
+  { href: "/privacy-policy", key: "privacy" },
+  { href: "/terms-and-conditions", key: "terms" },
 ];
 
 const socialLinks = [
@@ -51,16 +52,16 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-heading text-2xl font-bold">Melodigos</p>
-          <p className="mt-3 text-white/70">Less Burden. More Life</p>
+          <p className="mt-3 text-white/70"><T id="footer.tagline" /></p>
         </div>
 
         <div>
-          <h3 className="font-heading font-semibold">Company</h3>
+          <h3 className="font-heading font-semibold"><T id="footer.company" /></h3>
           <ul className="mt-3 space-y-2 text-white/70">
             {companyLinks.map((link) => (
-              <li key={link.label}>
+              <li key={link.key}>
                 <Link href={link.href} className="hover:text-accent">
-                  {link.label}
+                  <T id={`footer.${link.key}`} />
                 </Link>
               </li>
             ))}
@@ -68,20 +69,20 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="font-heading font-semibold">Contact</h3>
+          <h3 className="font-heading font-semibold"><T id="footer.contact" /></h3>
           <ul className="mt-3 space-y-2 text-white/70">
-            <li>Email: melodigostz@gmail.com</li>
-            <li>Phone: +255 659743238</li>
+            <li><T id="footer.email" />: melodigostz@gmail.com</li>
+            <li><T id="footer.phone" />: +255 659743238</li>
             <li>
               <Link href="/request-service" className="hover:text-accent">
-                Request a service
+                <T id="common.requestService" />
               </Link>
             </li>
           </ul>
         </div>
 
         <div>
-          <h3 className="font-heading font-semibold">Follow us</h3>
+          <h3 className="font-heading font-semibold"><T id="footer.followUs" /></h3>
           <ul className="mt-3 space-y-2 text-white/70">
             {socialLinks.map((link) => (
               <li key={link.label}>
@@ -103,12 +104,12 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-sm text-white/70 sm:flex-row sm:justify-between">
-          <p>&#169; 2026 Melodigos. All rights reserved.</p>
+          <p>&#169; {new Date().getFullYear()} Melodigos. <T id="footer.rights" /></p>
           <ul className="flex gap-6">
             {legalLinks.map((link) => (
               <li key={link.href}>
                 <Link href={link.href} className="hover:text-accent">
-                  {link.label}
+                  <T id={`footer.${link.key}`} />
                 </Link>
               </li>
             ))}
